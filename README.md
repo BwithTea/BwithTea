@@ -2,9 +2,9 @@
 
 🚀 **Software Engineer | Content Creator | Lifelong Learner**
 
-I’m a **Software Engineer** studying at **Western Governors University** since 2024, driven by a passion for building technology that makes everyday life better.  
+I’m a **Software Engineer** with a B.S. in Software Engineering from WGU (2026), driven by a passion for building technology that makes everyday life better.  
 
-As a **content creator with over 75,000 subscribers**, I’ve learned to blend creativity with problem‑solving — skills that translate directly into building clear, user‑focused solutions.
+As a **content creator with over 75,000 subscribers**, I’ve learned to blend creativity with problem‑solving, skills that translate directly into building clear, user‑focused solutions.
 
 Along the way, I’ve developed the core abilities that matter in any professional environment:  
 - communicating ideas clearly  
@@ -27,8 +27,8 @@ I’m looking for more opportunities to **grow in a professional setting**, coll
 
 ---
 ### 🎥 My Channels
-- [BwithTea](https://youtube.com/@BwithTea) — Roblox gameplay, creativity, and community (75K+ subscribers)  
-- [TeaDevs](https://www.youtube.com/channel/UCG84TNLBTc1e1-i7yf45swQ) — Teaching Roblox game development and scripting for beginners
+- [BwithTea](https://youtube.com/@BwithTea): Roblox gameplay, creativity, and community (75K+ subscribers)  
+- [TeaDevs](https://www.youtube.com/channel/UCG84TNLBTc1e1-i7yf45swQ): Teaching Roblox game development and scripting for beginners
   
 ---
 
@@ -39,7 +39,7 @@ I’m looking for more opportunities to **grow in a professional setting**, coll
 *Tech:* React · Express · Node.js · OpenAI API
 
 ### 🧾 [SEO Generator](https://github.com/BwithTea/Title-Generator)
-**SEO GEN** is an AI-powered web app that automates YouTube titles, tags, and metadata generation — turning a time-consuming process into a few clicks.  
+**SEO GEN** is an AI-powered web app that automates YouTube titles, tags, and metadata generation, turning a time-consuming process into a few clicks.  
 *Tech:* Node.js · Express · Firestore · OpenAI API  
 
 ### ⏱️ [ThinkLink](https://github.com/BwithTea/ThinkLink) 
@@ -57,7 +57,7 @@ I’m looking for more opportunities to **grow in a professional setting**, coll
 
 ## ⚙️ Tech Stack
 **Languages:**  JavaScript · Python · SQL · Lua · Java  
-**Frameworks:** React · Next.js · Node.js · Firebase  
+**Frameworks:** React · Next.js · Node.js · Spring Boot · Firebase  
 **Tools:** Git · Figma · AWS · OpenAI API · Roblox Studio  
 
 
@@ -71,10 +71,9 @@ I’m focused on expanding my technical toolset and building impactful personal 
 
 ## 🌐 Connect With Me
 - 💼 [LinkedIn](https://www.linkedin.com/in/brycemoran)
-- 💻 [Portfolio] -- TBD
+- 💻 Portfolio (coming soon)
 - ✉️ bmor539@wgu.edu
 
 ---
 
 ⭐ *“Creating tools that make life a little easier so you spend time doing what you enjoy.”*
-
